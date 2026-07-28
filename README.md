@@ -8,3 +8,4 @@ Estudiantes
 Josue Zuniga Porras
 Joseph Rodriguez Fallas
 Alexandra Cascante
+Tare Blanco Gutierrez
